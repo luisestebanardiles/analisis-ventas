@@ -88,7 +88,7 @@ Instalación rápida:
 - pip install pandas jupyterlab
 
 Orden de ejecución:
-1. Abrir `practica.ipynb` en Jupyter / VS Code.
+1. Abrir `main.ipynb` en Jupyter / VS Code.
 2. Ejecutar las celdas en orden secuencial (las transformaciones dependen de pasos previos).
 3. Verificar outputs y archivos generados en la carpeta del notebook.
 
@@ -98,12 +98,13 @@ Notas:
 
 ## 6. Archivos generados
 - Datasets limpios (exportados por el notebook):
+Estan dentro de la carpeta dataset_limpios
   - `clientes_limpio.csv`
   - `productos_limpio.csv`
   - `ventas_limpio.csv`
   - `detalle_limpio.csv`
 - Notebooks / scripts:
-  - `practica.ipynb` (notebook principal con todo el proceso)
+  - `main.ipynb` (notebook principal con todo el proceso)
   - `documentacion_desafio.md` (este documento)
 - Archivos originales:
   - `clientes99.csv`, `productos99.csv`, `ventas99.csv`, `detalle_ventas99.csv`
@@ -112,4 +113,5 @@ Notas:
 - La limpieza de datos requiere combinación de reglas automáticas y decisiones de negocio (qué eliminar vs imputar).  
 - Registrar las decisiones (aquí documentadas) es clave para reproducibilidad y explicabilidad.  
 - Recomendaciones: mantener un pipeline reproducible (scripts/funciones), versionar datasets limpios y documentar cambios por lote/fecha.
+- Con ayuda de copilot puse todos los dataset en sus respectivas carpetas y cambie el main para que esten bien referenciados con su nueva ruta
 

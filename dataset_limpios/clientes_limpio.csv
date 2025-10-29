@@ -1,0 +1,101 @@
+id_cliente,nombre_cliente,email,ciudad
+1,Mariana Lopez,mariana.lopez@mail.com,Carlos Paz
+2,Nicolas Rojas,nicolas.rojas@mail.com,Carlos Paz
+3,Hernan Martinez,hernan.martinez@mail.com,Rio Cuarto
+4,Uma Martinez,uma.martinez@mail.com,Carlos Paz
+5,Agustina Flores,agustina.flores@mail.com,Cordoba
+6,Uma Medina,uma.medina@mail.com,Villa Maria
+7,Emilia Castro,emilia.castro@mail.com,Rio Cuarto
+8,Bruno Castro,bruno.castro@mail.com,Carlos Paz
+9,Yamila Molina,yamila.molina@mail.com,Carlos Paz
+10,Karina Acosta,karina.acosta@mail.com,Cordoba
+11,Helena Sanchez,helena.sanchez@mail.com,Villa Maria
+12,Gael Gomez,gael.gomez@mail.com,Alta Gracia
+13,Ivana Sanchez,ivana.sanchez@mail.com,Carlos Paz
+14,Gael Martinez,gael.martinez@mail.com,Carlos Paz
+15,Tomas Ruiz,tomas.ruiz@mail.com,Cordoba
+16,Felipe Alvarez,felipe.alvarez@mail.com,Rio Cuarto
+17,Pablo Gomez,pablo.gomez@mail.com,Villa Maria
+18,Ivana Torres,ivana.torres@mail.com,Carlos Paz
+19,Uma Silva,uma.silva@mail.com,Mendiolaza
+20,Tomas Acosta,tomas.acosta@mail.com,Rio Cuarto
+21,Elena Rodriguez,elena.rodriguez@mail.com,Alta Gracia
+22,Franco Rodriguez,franco.rodriguez@mail.com,Alta Gracia
+23,Helena Fernandez,helena.fernandez@mail.com,Rio Cuarto
+24,Nicolas Silva,nicolas.silva@mail.com,Villa Maria
+25,Karina Castro,karina.castro@mail.com,Rio Cuarto
+26,Camila Sanchez,camila.sanchez@mail.com,Alta Gracia
+27,Tomas Castro,tomas.castro@mail.com,Rio Cuarto
+28,Rocio Silva,rocio.silva@mail.com,Cordoba
+29,Diego Fernandez,diego.fernandez@mail.com,Alta Gracia
+30,Ivana Medina,ivana.medina@mail.com,Alta Gracia
+31,Felipe Ruiz,felipe.ruiz@mail.com,Villa Maria
+32,Martina Alvarez,martina.alvarez@mail.com,Mendiolaza
+33,Franco Acosta,franco.acosta@mail.com,Rio Cuarto
+34,Bruno Castro,bruno.castro2@mail.com,Villa Maria
+35,Yamila Lopez,yamila.lopez@mail.com,Mendiolaza
+36,Martina Molina,martina.molina@mail.com,Mendiolaza
+37,Martina Perez,martina.perez@mail.com,Mendiolaza
+38,Franco Herrera,franco.herrera@mail.com,Alta Gracia
+39,Santiago Diaz,santiago.diaz@mail.com,Alta Gracia
+40,Felipe Diaz,felipe.diaz@mail.com,Rio Cuarto
+41,Elena Rodriguez,elena.rodriguez2@mail.com,Alta Gracia
+42,Tomas Flores,tomas.flores@mail.com,Alta Gracia
+43,Lucas Perez,lucas.perez@mail.com,Mendiolaza
+44,Camila Romero,camila.romero@mail.com,Carlos Paz
+45,Olivia Castro,olivia.castro@mail.com,Rio Cuarto
+46,Agustina Martinez,agustina.martinez@mail.com,Alta Gracia
+47,Franco Silva,franco.silva@mail.com,Alta Gracia
+48,Rocio Alvarez,rocio.alvarez@mail.com,Cordoba
+49,Olivia Gomez,olivia.gomez@mail.com,Rio Cuarto
+50,Lucas Diaz,lucas.diaz@mail.com,Carlos Paz
+51,Agustina Gomez,agustina.gomez@mail.com,Rio Cuarto
+52,Diego Diaz,diego.diaz@mail.com,Rio Cuarto
+53,Emilia Rojas,emilia.rojas@mail.com,Mendiolaza
+54,Uma Herrera,uma.herrera@mail.com,Alta Gracia
+55,Olivia Ruiz,olivia.ruiz@mail.com,Mendiolaza
+56,Bruno Diaz,bruno.diaz@mail.com,Rio Cuarto
+57,Julian Acosta,julian.acosta@mail.com,Rio Cuarto
+58,Karina Acosta,karina.acosta2@mail.com,Rio Cuarto
+59,Emilia Ruiz,emilia.ruiz@mail.com,Villa Maria
+60,Uma Gonzalez,uma.gonzalez@mail.com,Alta Gracia
+61,Guadalupe Martinez,guadalupe.martinez@mail.com,Rio Cuarto
+62,Guadalupe Romero,guadalupe.romero@mail.com,Carlos Paz
+63,Pablo Medina,pablo.medina@mail.com,Cordoba
+64,Julian Alvarez,julian.alvarez@mail.com,Villa Maria
+65,Tomas Perez,tomas.perez@mail.com,Alta Gracia
+66,Tomas Herrera,tomas.herrera@mail.com,Villa Maria
+67,Ivana Romero,ivana.romero@mail.com,Alta Gracia
+68,Uma Torres,uma.torres@mail.com,Villa Maria
+69,Felipe Flores,felipe.flores@mail.com,Rio Cuarto
+70,Julian Diaz,julian.diaz@mail.com,Carlos Paz
+71,Valentina Alvarez,valentina.alvarez@mail.com,Villa Maria
+72,Camila Rodriguez,camila.rodriguez@mail.com,Cordoba
+73,Yamila Diaz,yamila.diaz@mail.com,Alta Gracia
+74,Zoe Flores,zoe.flores@mail.com,Carlos Paz
+75,Santiago Castro,santiago.castro@mail.com,Rio Cuarto
+76,Pablo Perez,pablo.perez@mail.com,Mendiolaza
+77,Bruno Alvarez,bruno.alvarez@mail.com,Villa Maria
+78,Emilia Alvarez,emilia.alvarez@mail.com,Villa Maria
+79,Olivia Perez,olivia.perez@mail.com,Carlos Paz
+80,Gael Ruiz,gael.ruiz@mail.com,Mendiolaza
+81,Camila Ruiz,camila.ruiz@mail.com,Carlos Paz
+82,Lucas Lopez,lucas.lopez@mail.com,Alta Gracia
+83,Franco Gomez,franco.gomez@mail.com,Rio Cuarto
+84,Pablo Sanchez,pablo.sanchez@mail.com,Cordoba
+85,Agustina Martinez,agustina.martinez2@mail.com,Mendiolaza
+86,Diego Torres,diego.torres@mail.com,Cordoba
+87,Bautista Lopez,bautista.lopez@mail.com,Alta Gracia
+88,Felipe Castro,felipe.castro@mail.com,Villa Maria
+89,Karina Martinez,karina.martinez@mail.com,Rio Cuarto
+90,Guadalupe Ruiz,guadalupe.ruiz@mail.com,Rio Cuarto
+91,Uma Sanchez,uma.sanchez@mail.com,Mendiolaza
+92,Mariana Rodriguez,mariana.rodriguez@mail.com,Alta Gracia
+93,Gael Rojas,gael.rojas@mail.com,Alta Gracia
+94,Elena Sanchez,elena.sanchez@mail.com,Mendiolaza
+95,Olivia Perez,olivia.perez2@mail.com,Rio Cuarto
+96,Rocio Gonzalez,rocio.gonzalez@mail.com,Cordoba
+97,Uma Alvarez,uma.alvarez@mail.com,Cordoba
+98,Camila Castro,camila.castro@mail.com,Cordoba
+99,Bruno Molina,bruno.molina@mail.com,Villa Maria
+100,Agustina Lopez,agustina.lopez@mail.com,C
