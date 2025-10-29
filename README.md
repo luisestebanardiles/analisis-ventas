@@ -5,7 +5,7 @@ Descripción:
 Proyecto de limpieza y análisis de datos utilizando Python y la librería pandas.
 El objetivo fue identificar, corregir y documentar problemas comunes en bases de datos relacionales (clientes, ventas, productos y detalle_ventas) aplicando buenas prácticas de limpieza, consistencia y análisis exploratorio.
 
-🧠 Objetivos del proyecto
+ Objetivos del proyecto
 
 - Diagnosticar la estructura y calidad de las bases de datos originales.
 
